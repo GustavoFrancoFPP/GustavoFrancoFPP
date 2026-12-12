@@ -1,186 +1,92 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=6B21A5&text=Gustavo%20Franco&fontColor=FFFFFF&fontSize=45&animation=twinkling&fontAlignY=35" width="100%">
+<img src="https://capsule-render.vercel.app/api?type=waving&height=170&color=6B21A5&text=Gustavo%20Franco&fontColor=FFFFFF&fontSize=42&fontAlignY=34&desc=Desenvolvimento%20de%20Sistemas%20%E2%80%A2%20Eletroeletr%C3%B4nica%20%E2%80%A2%20IoT&descAlignY=56&descSize=16" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=3000&pause=800&color=B14BFF&center=true&vCenter=true&width=700&lines=Back-End+Developer;IoT+Enthusiast;PHP+%7C+Laravel+%7C+MySQL;Arduino+%7C+ESP32+%7C+Automacao;Software+%2B+Hardware" />
+**Estudante técnico de Desenvolvimento de Sistemas (SENAI) e Eletroeletrônica (ETEC) · Limeira, SP**
 
-</div>
-
----
-
-# 👨‍💻 Sobre Mim
-
-Olá! Sou **Gustavo Franco**, estudante de **Desenvolvimento de Sistemas no SENAI Luiz Varga** e de **Eletroeletrônica na ETEC Trajano Camargo**.
-
-Minha formação une duas áreas que se completam: **software** e **hardware**. Tenho interesse em desenvolver soluções que conectem sistemas web, banco de dados, automação e dispositivos inteligentes.
-
-Atualmente sou **Aprendiz na Ajinomoto do Brasil**, onde desenvolvo disciplina profissional, trabalho em equipe e visão prática de processos industriais.
-
-Meu foco está em **Back-End Development**, **IoT**, **Automação** e criação de sistemas que resolvam problemas reais.
-
----
-
-# 🚀 Atualmente
-
-- 📚 Estudante de Desenvolvimento de Sistemas
-- ⚡ Estudante de Eletroeletrônica
-- 🏭 Aprendiz na Ajinomoto do Brasil
-- 💻 Foco em Back-End
-- 🤖 Interesse em IoT e automação
-
----
-
-# 📫 Contato
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/gustavo-franco-528298353">
-<img src="https://img.shields.io/badge/LinkedIn-B14BFF?style=for-the-badge&logo=linkedin&logoColor=white">
-</a>
-
-<a href="mailto:gustavofpp@outlook.com">
-<img src="https://img.shields.io/badge/Email-B14BFF?style=for-the-badge&logo=gmail&logoColor=white">
-</a>
-
-<a href="https://www.instagram.com/gstv.franco">
-<img src="https://img.shields.io/badge/Instagram-B14BFF?style=for-the-badge&logo=instagram&logoColor=white">
-</a>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Gustavo%20Franco-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gustavo-franco-528298353)
+[![E-mail](https://img.shields.io/badge/E--mail-gustavofpp%40outlook.com-6B21A5?style=flat-square)](mailto:gustavofpp@outlook.com)
 
 </div>
 
 ---
 
-# 🛠️ Stack Tecnológico
+## Sobre mim
 
-<div align="center">
+Estou terminando duas formações técnicas que se completam: **Desenvolvimento de Sistemas**, no SENAI Luiz Varga, e **Eletroeletrônica**, na ETEC Trajano Camargo, as duas em Limeira, SP. Gosto de projetos em que software e hardware trabalham juntos, como uma API que atende um site e um aplicativo ou um ESP32 que lê sensores e aciona motores.
 
-### Front-End
+Fiz parte do programa **Jovem Aprendiz da Ajinomoto do Brasil** (jul/2025 – dez/2026), com a formação técnica realizada no SENAI.
 
-<img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,flutter,dart"/>
-
-### Back-End
-
-<img src="https://skillicons.dev/icons?i=php,laravel,nodejs,python"/>
-
-### Banco de Dados
-
-<img src="https://skillicons.dev/icons?i=mysql"/>
-
-### IoT & Embarcados
-
-<img src="https://skillicons.dev/icons?i=arduino,c,cpp"/>
-
-### Ferramentas
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,windows"/>
-
-</div>
+**O que procuro:** estágio ou primeira vaga em desenvolvimento de software (back-end, front-end ou full stack) ou em suporte de TI. Também tenho interesse em eletroeletrônica e automação.
 
 ---
 
-# 🎯 Áreas de Interesse
+## Projetos em destaque
 
-<div align="center">
+### [ARGOS](https://github.com/Guilherme1ds/ARGOS): sistema de achados e perdidos
+TCC do SENAI (2026), feito em dupla com [Guilherme Bernardi](https://github.com/Guilherme1ds).
 
-<img src="https://img.shields.io/badge/Back--End-B14BFF?style=for-the-badge">
-<img src="https://img.shields.io/badge/IoT-B14BFF?style=for-the-badge">
-<img src="https://img.shields.io/badge/Arduino-B14BFF?style=for-the-badge">
-<img src="https://img.shields.io/badge/ESP32-B14BFF?style=for-the-badge">
-<img src="https://img.shields.io/badge/MySQL-B14BFF?style=for-the-badge">
-<img src="https://img.shields.io/badge/Laravel-B14BFF?style=for-the-badge">
+Site e aplicativo para publicar, buscar e devolver objetos perdidos. Tem busca com filtros, correspondência automática entre itens perdidos e encontrados, chat privado entre as partes e notificações. O projeto também trata de privacidade (LGPD), segurança e acessibilidade, e o site funciona em português, inglês e espanhol.
 
-</div>
+`Node.js` `Express` `TypeScript` `React` `Vite` `Flutter` `SQLite` `Docker`
 
----
+### [Smart Dog House](https://github.com/GustavoFrancoFPP/SDH.Trajano): alimentador e bebedouro automatizado para cães
+TCC da ETEC Trajano Camargo (2026).
 
-# 📊 Estatísticas GitHub
+Sistema IoT que automatiza a alimentação e o abastecimento de água de cães. Usa um ESP32 com sensores de nível de líquido, módulos relé e servo motor, e tem um aplicativo em Flutter integrado.
 
-<div align="center">
+`ESP32` `C/C++` `Arduino IDE` `Flutter` `Dart`
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=GustavoFrancoFPP&show_icons=true&theme=midnight-purple&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GustavoFrancoFPP&layout=compact&langs_count=8&theme=midnight-purple&hide_border=true&bg_color=0D1117"/>
-
-</div>
-
-<br>
-
-<div align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com?user=GustavoFrancoFPP&theme=midnight-purple&hide_border=true&background=0D1117&stroke=B14BFF&ring=B14BFF&fire=B14BFF&currStreakLabel=B14BFF"/>
-
-</div>
+### Estudos e atividades do curso
+| Repositório | Conteúdo |
+|---|---|
+| [3Termo-Back-End](https://github.com/GustavoFrancoFPP/3Termo-Back-End) | Atividades de back-end com Laravel |
+| [Back-End](https://github.com/GustavoFrancoFPP/Back-End) | PHP e seus frameworks |
+| [Banco-de-Dados](https://github.com/GustavoFrancoFPP/Banco-de-Dados) | Atividades de banco de dados |
+| [PDM](https://github.com/GustavoFrancoFPP/PDM) | Desenvolvimento mobile com Flutter |
+| [IoT](https://github.com/GustavoFrancoFPP/IoT) | Projetos de Internet das Coisas |
+| [DATA](https://github.com/GustavoFrancoFPP/DATA) | Análise de dados com Jupyter Notebook |
+| [PIZZARIA-ADM-E-CLIENTE](https://github.com/GustavoFrancoFPP/PIZZARIA-ADM-E-CLIENTE) | Site de pizzaria (cliente e administração) em HTML, CSS e JavaScript |
 
 ---
 
-# 🏆 Conquistas
+## Tecnologias
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=GustavoFrancoFPP&theme=algolia&no-frame=true&no-bg=true&margin-w=15&margin-h=15"/>
+**Linguagens**<br>
+<img src="https://skillicons.dev/icons?i=php,js,python,c,cpp,dart" />
+
+**Web e mobile**<br>
+<img src="https://skillicons.dev/icons?i=html,css,bootstrap,laravel,nodejs,flutter" />
+
+**Banco de dados, hardware e ferramentas**<br>
+<img src="https://skillicons.dev/icons?i=mysql,arduino,git,github,vscode" />
 
 </div>
 
----
-
-# 📈 Atividade
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=GustavoFrancoFPP&theme=react-dark&bg_color=0D1117&color=B14BFF&line=B14BFF&point=FFFFFF&hide_border=true"/>
-
-</div>
+**Eletrônica e IoT:** circuitos eletrônicos, ESP32, Arduino, sensores, módulos relé e servo motores.
 
 ---
 
-# 🧩 Resumo do Perfil
+## Formação
 
-<div align="center">
+- **Técnico em Desenvolvimento de Sistemas**, SENAI Luiz Varga (2025 – 2026)
+- **Ensino Médio integrado ao Técnico em Eletroeletrônica**, ETEC Trajano Camargo (2024 – 2026)
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=GustavoFrancoFPP&theme=github_dark"/>
+**Certificação:** [Introduction to IoT – Cisco Networking Academy](https://www.credly.com/badges/3ef607cd-9ced-45bc-8bf7-dc45f05dfae6) (2025)
 
-</div>
+**Cursos complementares:** FluêncIA – Fundamentos da Inteligência Artificial, Ética na Inteligência Artificial, Por Dentro da Segurança Cibernética, Excel Básico e Segurança do Trabalho (SENAI); Preparação para o Mundo do Trabalho (Senac). Os certificados estão em [Cursos_Senai](https://github.com/GustavoFrancoFPP/Cursos_Senai).
 
----
-
-# 🦖 Jogo do Dinossauro
-
-<div align="center">
-
-<p><strong>Clique abaixo para jogar:</strong></p>
-
-<a href="https://htmlpreview.github.io/?https://github.com/GustavoFrancoFPP/GustavoFrancoFPP/blob/main/dino-game.html">
-<img src="https://img.shields.io/badge/🎮%20JOGAR%20AGORA-B14BFF?style=for-the-badge">
-</a>
-
-</div>
+**Idiomas:** português (nativo) e inglês (intermediário).
 
 ---
 
-# 🐍 Contribuições
-
-<picture align="center">
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GustavoFrancoFPP/GustavoFrancoFPP/output/github-contribution-grid-snake-dark.svg">
-<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/GustavoFrancoFPP/GustavoFrancoFPP/output/github-contribution-grid-snake.svg">
-<img alt="snake animation" src="https://raw.githubusercontent.com/GustavoFrancoFPP/GustavoFrancoFPP/output/github-contribution-grid-snake-dark.svg">
-</picture>
-
----
+## Contato
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3"/>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gustavo-franco-528298353)
+[![E-mail](https://img.shields.io/badge/gustavofpp%40outlook.com-6B21A5?style=for-the-badge)](mailto:gustavofpp@outlook.com)
 
-<br><br>
-
-<img src="https://komarev.com/ghpvc/?username=GustavoFrancoFPP&color=B14BFF&style=for-the-badge&label=VISITANTES"/>
-
-<br><br>
-
-💜 Obrigado por visitar meu perfil!
-
-</div>
-
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=6B21A5&section=footer"/>
 </div>
