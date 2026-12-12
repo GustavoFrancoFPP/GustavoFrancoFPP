@@ -4,7 +4,7 @@
 
 **Estudante técnico de Desenvolvimento de Sistemas (SENAI) e Eletroeletrônica (ETEC) · Limeira, SP**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Gustavo%20Franco-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gustavo-franco-528298353)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Gustavo%20Franco-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gustavo-franco-pereira-41b006456)
 [![E-mail](https://img.shields.io/badge/E--mail-gustavofpp%40outlook.com-6B21A5?style=flat-square)](mailto:gustavofpp@outlook.com)
 
 </div>
@@ -76,7 +76,7 @@ Sistema IoT que automatiza a alimentação e o abastecimento de água de cães. 
 
 **Certificação:** [Introduction to IoT – Cisco Networking Academy](https://www.credly.com/badges/3ef607cd-9ced-45bc-8bf7-dc45f05dfae6) (2025)
 
-**Cursos complementares:** FluêncIA – Fundamentos da Inteligência Artificial, Ética na Inteligência Artificial, Por Dentro da Segurança Cibernética, Excel Básico e Segurança do Trabalho (SENAI); Preparação para o Mundo do Trabalho (Senac). Os certificados estão em [Cursos_Senai](https://github.com/GustavoFrancoFPP/Cursos_Senai).
+**Cursos complementares (SENAI, 2025 – 2026):** FluêncIA – Fundamentos da Inteligência Artificial, Ética na Inteligência Artificial, Por Dentro da Segurança Cibernética, Desvendando a Indústria 4.0, Fundamentos da Gestão de Projetos Aplicados na Indústria, Design Thinking, Excel Básico e Segurança no Trabalho. Alguns certificados estão em [Cursos_Senai](https://github.com/GustavoFrancoFPP/Cursos_Senai).
 
 **Idiomas:** português (nativo) e inglês (intermediário).
 
@@ -86,7 +86,7 @@ Sistema IoT que automatiza a alimentação e o abastecimento de água de cães. 
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gustavo-franco-528298353)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gustavo-franco-pereira-41b006456)
 [![E-mail](https://img.shields.io/badge/gustavofpp%40outlook.com-6B21A5?style=for-the-badge)](mailto:gustavofpp@outlook.com)
 
 </div>
