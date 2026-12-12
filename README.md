@@ -82,6 +82,16 @@ Sistema IoT que automatiza a alimentação e o abastecimento de água de cães. 
 
 ---
 
+## Contribuições
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GustavoFrancoFPP/GustavoFrancoFPP/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/GustavoFrancoFPP/GustavoFrancoFPP/output/github-contribution-grid-snake.svg">
+  <img alt="Animação de uma cobrinha percorrendo o gráfico de contribuições do GitHub" src="https://raw.githubusercontent.com/GustavoFrancoFPP/GustavoFrancoFPP/output/github-contribution-grid-snake-dark.svg">
+</picture>
+
+---
+
 ## Contato
 
 <div align="center">
